@@ -10,8 +10,38 @@
 
 		
 		<style>/* This is an arbitrary CSS string added to the bundle */
-body { font-size: 1.1rem; padding: 0 1rem; }
+body {
+	padding: 0 1rem;
+	font-family: "Inter", sans-serif;
+	background-color: Beige;
+}
+
 main { max-width: 70ch; }
+
+.visually-hidden {
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
+}
+
+#skip-link:focus {
+	clip: auto;
+	clip-path: none;
+	height: auto;
+	overflow: visible;
+	position: fixed;
+	inset-block-start: 0.75rem;
+	inset-inline-start: 0.75rem;
+	width: auto;
+	padding: 0.35rem 0.65rem;
+	background: Beige;
+	border: 1px solid currentColor;
+	z-index: 100;
+}
 
 pre code.hljs {
   display: block;
@@ -97,11 +127,17 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 }
 .hljs-strong {
   font-weight: bold
+}
+body {
+}
+
+th, td {
+	padding-right: 1rem;
+	text-align: left;
 }</style>
 		
 
 		<link rel="stylesheet" href="https://unpkg.com/katex@latest/dist/katex.min.css">
-
 
 	</head>
 	<body>
@@ -114,54 +150,60 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 					
 					<li class="nav-item"><a href="/">Home</a></li>
 					
-					
-					<li class="nav-item"><a href="/feed/feed.xml">Feed</a></li>
-					
 				</ul>
 			</nav>
 		</header>
 
 		<main id="main">
 			<heading-anchors>
-				<h1 id="favourite-animes">Favourite Animes</h1>
+				
+<h1 id="favourite-animes">Favourite Animes</h1>
 
 <table>
-  <thead>
-    <tr>
-      <th style="padding-right: 1rem; text-align: left;">Title</th>
-      <th style="padding-right: 1rem; text-align: left;">Year</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="padding-right: 1rem;">Fullmetal Alchemist: Brotherhood</td>
-      <td style="padding-right: 1rem;">2009</td>
-    </tr>
-    <tr>
-      <td style="padding-right: 1rem;">Welcome to the N.H.K.</td>
-      <td style="padding-right: 1rem;">2006</td>
-    </tr>
-    <tr>
-      <td style="padding-right: 1rem;">Made in Abyss</td>
-      <td style="padding-right: 1rem;">2017</td>
-    </tr>
-    <tr>
-      <td style="padding-right: 1rem;">Samurai Champloo</td>
-      <td style="padding-right: 1rem;">2004</td>
-    </tr>
-    <tr>
-      <td style="padding-right: 1rem;">Shigurui</td>
-      <td style="padding-right: 1rem;">2007</td>
-    </tr>
-    <tr>
-      <td style="padding-right: 1rem;">Ranking of Kings</td>
-      <td style="padding-right: 1rem;">2021</td>
-    </tr>
-    <tr>
-      <td style="padding-right: 1rem;">One Piece</td>
-      <td style="padding-right: 1rem;">1999</td>
-    </tr>
-  </tbody>
+<thead>
+<tr>
+<th>Title</th>
+<th>Year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ACCA: 13-Territory Inspection Dept.</td>
+<td>2017</td>
+</tr>
+<tr>
+<td>Fullmetal Alchemist: Brotherhood</td>
+<td>2009</td>
+</tr>
+<tr>
+<td>Welcome to the N.H.K.</td>
+<td>2006</td>
+</tr>
+<tr>
+<td>Made in Abyss</td>
+<td>2017</td>
+</tr>
+<tr>
+<td>Samurai Champloo</td>
+<td>2004</td>
+</tr>
+<tr>
+<td>Shigurui</td>
+<td>2007</td>
+</tr>
+<tr>
+<td>Ranking of Kings</td>
+<td>2021</td>
+</tr>
+<tr>
+<td>One Piece</td>
+<td>1999</td>
+</tr>
+<tr>
+<td>Nippon Sangoku</td>
+<td>2026</td>
+</tr>
+</tbody>
 </table>
 
 
@@ -174,7 +216,7 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 			</p>
 		</footer>
 
-		<!-- This page `/lists/anime/` was built on 2026-11-06T09:24:09.433Z -->
+		<!-- This page `/lists/anime/` was built on 2026-12-10T06:49:03.020Z -->
 		<script type="module" src="/dist/xbxy_EL6cU.js"></script>
 	</body>
 </html>

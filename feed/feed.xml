@@ -5,110 +5,11 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2026-03-03T00:00:00Z</updated>
+  <updated>2023-03-04T00:00:00Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
   </author>
-  <entry>
-    <title>Note: The Little Schemer</title>
-    <link href="https://example.com/blog/notes-tlhe-little-schemer/" />
-    <updated>2026-03-03T00:00:00Z</updated>
-    <id>https://example.com/blog/notes-tlhe-little-schemer/</id>
-    <content type="html">&lt;h2 id=&quot;intro&quot;&gt;Intro&lt;/h2&gt;
-&lt;p&gt;&amp;quot;The Little Schemer&amp;quot; is a book written by Daniel P. Friedman and Matthias
-Felleisen. It discusses recursion and continuous passing style. It uses Scheme
-programming language (from Lisp family) to discuss these topics. It builds up
-complexity of the functions from the first principles.&lt;/p&gt;
-&lt;p&gt;I decided to read this book for two reasons:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;Is considered one of the classics of the field.&lt;/li&gt;
-&lt;li&gt;I wanted an entry point to learn a Lisp family language.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;p&gt;The format the book is written in unique. It&#39;s like a workbook. On the left half
-of the page, there&#39;s a question, and on the right half is the answer. This gets
-you to engage with the material. As you can&#39;t just leisurely skim the book while
-doomscrolling. You can&#39;t jump a few pages without missing the plot.&lt;/p&gt;
-&lt;p&gt;I am writing this &lt;em&gt;note&lt;/em&gt; for my future self. So that if one day I decide to read
-&amp;quot;The Seasoned Schemer&amp;quot;, or re-read &amp;quot;The Litle Schemer&amp;quot;, this note might serve
-as a recap.&lt;/p&gt;
-&lt;h2 id=&quot;recursion&quot;&gt;Recursion&lt;/h2&gt;
-&lt;p&gt;Book has some axioms. It gets you to think in terms of the &amp;quot;base case&amp;quot;, when
-writing a recursive function. For example, here is the function to remove the
-first match from a list.&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;hljs language-scheme&quot;&gt;(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;define&lt;/span&gt;&lt;/span&gt; rember
-  (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;lambda&lt;/span&gt;&lt;/span&gt; (a lat)
-    (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cond&lt;/span&gt;&lt;/span&gt;
-     [(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;null?&lt;/span&gt;&lt;/span&gt; lat) (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;list&lt;/span&gt;&lt;/span&gt;)] &lt;span class=&quot;hljs-comment&quot;&gt;;; base case&lt;/span&gt;
-     [(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;eq?&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;car&lt;/span&gt;&lt;/span&gt; lat) a) (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cdr&lt;/span&gt;&lt;/span&gt; lat)]
-     [&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;else&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cons&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;car&lt;/span&gt;&lt;/span&gt; lat) (&lt;span class=&quot;hljs-name&quot;&gt;rember&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cdr&lt;/span&gt;&lt;/span&gt; lat)))])))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;But what if I want to remove all the matches?&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;hljs language-scheme&quot;&gt;(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;define&lt;/span&gt;&lt;/span&gt; multirember
-  (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;lambda&lt;/span&gt;&lt;/span&gt; (a lat)
-    (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cond&lt;/span&gt;&lt;/span&gt;
-     [(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;null?&lt;/span&gt;&lt;/span&gt; lat) (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;list&lt;/span&gt;&lt;/span&gt;)] &lt;span class=&quot;hljs-comment&quot;&gt;;; base case&lt;/span&gt;
-     [(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;eq?&lt;/span&gt;&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;car&lt;/span&gt;&lt;/span&gt; lat))
-      (&lt;span class=&quot;hljs-name&quot;&gt;multirember&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cdr&lt;/span&gt;&lt;/span&gt; lat))]
-     [&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;else&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cons&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;car&lt;/span&gt;&lt;/span&gt; lat)
-                 (&lt;span class=&quot;hljs-name&quot;&gt;multirember&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cdr&lt;/span&gt;&lt;/span&gt; lat)))])))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;But what if you also want to consider nested lists?&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;hljs language-scheme&quot;&gt;(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;define&lt;/span&gt;&lt;/span&gt; rember*
-  (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;lambda&lt;/span&gt;&lt;/span&gt; (a l)
-    (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cond&lt;/span&gt;&lt;/span&gt;
-     [(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;null?&lt;/span&gt;&lt;/span&gt; l) (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;list&lt;/span&gt;&lt;/span&gt;)] &lt;span class=&quot;hljs-comment&quot;&gt;;; base case&lt;/span&gt;
-     [(&lt;span class=&quot;hljs-name&quot;&gt;atom?&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;car&lt;/span&gt;&lt;/span&gt; l))
-      (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cond&lt;/span&gt;&lt;/span&gt;
-       [(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;eq?&lt;/span&gt;&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;car&lt;/span&gt;&lt;/span&gt; l))
-        (&lt;span class=&quot;hljs-name&quot;&gt;rember*&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cdr&lt;/span&gt;&lt;/span&gt; l))]
-       [&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;else&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cons&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;car&lt;/span&gt;&lt;/span&gt; l)
-                   (&lt;span class=&quot;hljs-name&quot;&gt;rember*&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cdr&lt;/span&gt;&lt;/span&gt; l)))])]
-     [&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;else&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cons&lt;/span&gt;&lt;/span&gt; (&lt;span class=&quot;hljs-name&quot;&gt;rember*&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;car&lt;/span&gt;&lt;/span&gt; l))
-                 (&lt;span class=&quot;hljs-name&quot;&gt;rember*&lt;/span&gt; a (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;cdr&lt;/span&gt;&lt;/span&gt; l)))])))
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;See how things are getting progressively more complex? Author gets you to start
-from something very simple and builds on top of it as you go on.&lt;/p&gt;
-&lt;p&gt;I really loved that the author gets us to build basic functions from other basic
-building block. For example, they get us to implement multiplication through
-repeated addition. And addition itself is built on top of a function who&#39;s job
-is to increment a number by 1. (Refer &lt;a href=&quot;https://en.wikipedia.org/wiki/Peano_axioms&quot;&gt;Peano arihtmetic&lt;/a&gt;)&lt;/p&gt;
-&lt;h2 id=&quot;currying&quot;&gt;Currying&lt;/h2&gt;
-&lt;p&gt;Imagine that a function, instead of returning a value, returns another function.
-And converting a function that takes multiple arguments into a series of
-function that take one argument.&lt;/p&gt;
-&lt;p&gt;Example&lt;/p&gt;
-&lt;pre&gt;&lt;code class=&quot;hljs language-scheme&quot;&gt;(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;define&lt;/span&gt;&lt;/span&gt; add
-  (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;lambda&lt;/span&gt;&lt;/span&gt; (x y)
-    (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;+&lt;/span&gt;&lt;/span&gt; x y)))
-
-(&lt;span class=&quot;hljs-name&quot;&gt;add&lt;/span&gt; &lt;span class=&quot;hljs-number&quot;&gt;3&lt;/span&gt; &lt;span class=&quot;hljs-number&quot;&gt;5&lt;/span&gt;) &lt;span class=&quot;hljs-comment&quot;&gt;;; 8&lt;/span&gt;
-
-&lt;span class=&quot;hljs-comment&quot;&gt;;; Curry&lt;/span&gt;
-(&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;define&lt;/span&gt;&lt;/span&gt; curried-add
-  (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;lambda&lt;/span&gt;&lt;/span&gt; (x)
-    (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;lambda&lt;/span&gt;&lt;/span&gt; (y)
-      (&lt;span class=&quot;hljs-name&quot;&gt;&lt;span class=&quot;hljs-built_in&quot;&gt;+&lt;/span&gt;&lt;/span&gt; x y))))
-
-((&lt;span class=&quot;hljs-name&quot;&gt;curried-add&lt;/span&gt; &lt;span class=&quot;hljs-number&quot;&gt;3&lt;/span&gt;) &lt;span class=&quot;hljs-number&quot;&gt;7&lt;/span&gt;) &lt;span class=&quot;hljs-comment&quot;&gt;;; 10&lt;/span&gt;
-&lt;/code&gt;&lt;/pre&gt;
-&lt;p&gt;NOTE: I first came across &amp;quot;Currying&amp;quot; while I was learning Scala for a backend
-project. And I have never seen it being used anywhere in production. If you
-have used this in production, I would like to know why and how.&lt;/p&gt;
-&lt;h2 id=&quot;continuous-passing-style&quot;&gt;Continuous Passing Style&lt;/h2&gt;
-&lt;ol&gt;
-&lt;li&gt;CPS
-3.1 What?
-3.2 How?
-3.3 Why?
-3.3.1 Because the recursive call is made at the end, the CPS functions are by design tail-recursive
-3.3.1 We can return a value anytime in the run without having to wind-down all of the nested calls.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;ul&gt;
-&lt;li&gt;Show a sample code of the standard factorial, and then the CPS one&lt;/li&gt;
-&lt;/ul&gt;
-</content>
-  </entry>
   <entry>
     <title>Program Review: Super Squats</title>
     <link href="https://example.com/blog/review-super-squats/" />

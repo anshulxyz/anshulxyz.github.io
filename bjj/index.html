@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>BJJ Training Log</title>
+		<meta name="description" content="Reverse-chronological Brazilian Jiu-Jitsu training notes.">
+		<link rel="alternate" href="/feed/feed.xml" type="application/atom+xml" title="Anshul&#39;s">
+		
+
+		
+		<style>/* This is an arbitrary CSS string added to the bundle */
+body {
+	padding: 0 1rem;
+	font-family: "Inter", sans-serif;
+	background-color: Beige;
+}
+
+main { max-width: 70ch; }
+
+.visually-hidden {
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
+}
+
+#skip-link:focus {
+	clip: auto;
+	clip-path: none;
+	height: auto;
+	overflow: visible;
+	position: fixed;
+	inset-block-start: 0.75rem;
+	inset-inline-start: 0.75rem;
+	width: auto;
+	padding: 0.35rem 0.65rem;
+	background: Beige;
+	border: 1px solid currentColor;
+	z-index: 100;
+}
+
+pre code.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 1em;
+	font-size: 0.9rem;
+}
+code.hljs {
+  padding: 3px 5px
+
+}
+/*
+Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine (@thingsinjars)
+*/
+.hljs {
+  color: #000;
+  background: #f8f8ff
+}
+.hljs-comment,
+.hljs-quote {
+  color: #408080;
+  font-style: italic
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-literal,
+.hljs-subst {
+  color: #954121
+}
+.hljs-number {
+  color: #40a070
+}
+.hljs-string,
+.hljs-doctag {
+  color: #219161
+}
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-section,
+.hljs-type {
+  color: #19469d
+}
+.hljs-params {
+  color: #00f
+}
+.hljs-title {
+  color: #458;
+  font-weight: bold
+}
+.hljs-tag,
+.hljs-name,
+.hljs-attribute {
+  color: #000080;
+  font-weight: normal
+}
+.hljs-variable,
+.hljs-template-variable {
+  color: #008080
+}
+.hljs-regexp,
+.hljs-link {
+  color: #b68
+}
+.hljs-symbol,
+.hljs-bullet {
+  color: #990073
+}
+.hljs-built_in {
+  color: #0086b3
+}
+.hljs-meta {
+  color: #999;
+  font-weight: bold
+}
+.hljs-deletion {
+  background: #fdd
+}
+.hljs-addition {
+  background: #dfd
+}
+.hljs-emphasis {
+  font-style: italic
+}
+.hljs-strong {
+  font-weight: bold
+}
+.bjj-intro {
+	color: color-mix(in srgb, currentColor 70%, transparent);
+	margin-block-end: 2rem;
+}
+
+.bjj-feed {
+	display: flex;
+	flex-direction: column;
+	gap: 2.25rem;
+}
+
+.bjj-session {
+	line-height: 1.6;
+	overflow-wrap: break-word;
+}
+
+.bjj-session:not(:last-child) {
+	padding-block-end: 2.25rem;
+	border-block-end: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+}
+
+.bjj-session-header {
+	margin-block-end: 1rem;
+}
+
+.bjj-session-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.35rem 0.75rem;
+	font-size: 0.9rem;
+	color: color-mix(in srgb, currentColor 65%, transparent);
+	margin-block-end: 0.35rem;
+}
+
+.bjj-session-number {
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+	color: inherit;
+	text-decoration: none;
+}
+
+.bjj-session-number:hover {
+	text-decoration: underline;
+}
+
+.bjj-session-title {
+	margin-block: 0 0.6rem;
+	font-size: 1.35rem;
+	line-height: 1.3;
+	text-wrap: balance;
+}
+
+.bjj-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.bjj-tag {
+	font-size: 0.8rem;
+	line-height: 1.3;
+	padding: 0.15rem 0.55rem;
+	border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+	border-radius: 999px;
+	background-color: color-mix(in srgb, currentColor 4%, transparent);
+}
+
+.bjj-session-body {
+	text-wrap: pretty;
+}
+
+.bjj-session-body h3 {
+	margin-block: 1.25rem 0.45rem;
+	font-size: 1.05rem;
+	line-height: 1.35;
+}
+
+.bjj-session-body p,
+.bjj-session-body ul,
+.bjj-session-body ol {
+	margin-block: 0.5rem;
+}</style>
+		
+
+		<link rel="stylesheet" href="https://unpkg.com/katex@latest/dist/katex.min.css">
+
+	</head>
+	<body>
+		<a href="#main" id="skip-link" class="visually-hidden">Skip to main content</a>
+
+		<header>
+			<!-- <a href="/" class="home-link">Anshul&#39;s</a> -->
+			<nav>
+				<ul class="nav">
+					
+					<li class="nav-item"><a href="/">Home</a></li>
+					
+				</ul>
+			</nav>
+		</header>
+
+		<main id="main">
+			<heading-anchors>
+				
+
+<h1 id="bjj-training-log">BJJ Training Log</h1>
+<p class="bjj-intro">Notes from the mats, newest session first.</p>
+
+
+
+<div class="bjj-feed"><article id="session-13" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-13">Session #13</a>
+				<time datetime="2026-12-05">5 December 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="first-open-mat-session">First Open Mat Session</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">openmat</li>
+				<li class="bjj-tag">injury</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<ul>
+<li>Attended first Open Mat session; rolled with 4 heavier, more experienced partners (X, Y, Z, G).</li>
+<li><em>Rounds:</em> Shut down by X and Y; submitted G three times; traded submissions with Z (hit 1 straight ankle lock).</li>
+<li><em>Injury Note:</em> Shot for Z's ankle in a later round, got caught in a guillotine, and felt a pop on the left side of the neck while falling. Delayed onset stiffness/pain (~8h post-session); took paracetamol + muscle relaxant combo.</li>
+<li><em>Takeaway:</em> Keep head posture up on leg entries, and add gentle neck conditioning <em>only after</em> full recovery.</li>
+</ul>
+
+		</div>
+	</article><article id="session-12" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-12">Session #12</a>
+				<time datetime="2026-12-04">4 December 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="back-control-submissions-and-escape">Back Control Submissions &amp; Escape</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">back-control</li>
+				<li class="bjj-tag">rnc</li>
+				<li class="bjj-tag">armbar</li>
+				<li class="bjj-tag">mount</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Today we learnt some sequence of submitting the partner from the back control.</p>
+<ol>
+<li>we can perform RNC.</li>
+<li>trap their arm under my leg, then perform RNC.</li>
+<li>trap the arm, go for RNC, and it doesn't work, try for a arm bar.</li>
+<li>Escape from Back control with prevent the partner from going to Mount using the arm/elbow as a frame.</li>
+</ol>
+
+		</div>
+	</article><article id="session-11" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-11">Session #11</a>
+				<time datetime="2026-11-27">27 November 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="return-from-elbow-recovery-and-closed-guard-100-series">Return from Elbow Recovery &amp; Closed Guard 100% Series</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">closed-guard</li>
+				<li class="bjj-tag">guillotine</li>
+				<li class="bjj-tag">100-percent-sweep</li>
+				<li class="bjj-tag">rnc</li>
+				<li class="bjj-tag">mount</li>
+				<li class="bjj-tag">ko-soto-gari</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>I went to the BJJ class after more a month (last time I went to BJJ class on 2026-10-23 Fri). I was avoiding it because of that pain in my left elbow, after I posted my arm while being taken down.</p>
+<ul>
+<li>Returned to the mats after a 35-day recovery break following the left elbow hyperextension on 2026-10-12 Mon. Zero pain during drills or live rounds.</li>
+</ul>
+<h3 id="techniques-drilled-closed-guard-guillotine-and-100-series">Techniques Drilled (Closed Guard Guillotine &amp; 100% Series)</h3>
+<ul>
+<li><strong>Closed Guard Guillotine (Takedown Counter):</strong> Wrapping the opponent's neck as they shoot for the hips and sitting straight into Closed Guard to lock their posture down and finish the choke.</li>
+<li><strong>The 100% Submission (Armpit Half-Nelson Crank):</strong> When the Closed Guard Guillotine stalls, slipping the choking arm out from under the neck and threading it deep under the opponent's armpit so the forearm comes up behind their shoulder/neck; grabbing that wrist with the free hand and pulling upward to fold their head into their chest.</li>
+<li><strong>The 100% Sweep (Closed Guard to Full Mount):</strong> Using the 100% armpit lever—which traps their posting arm—to open the closed guard, angle the hips, and roll the opponent flat onto their back directly into Full Mount.</li>
+</ul>
+<h3 id="live-rolling">Live Rolling</h3>
+<ul>
+<li><strong>Round 1 (Newer partner, 3 classes in):</strong> Performed RNC, and a choke from full mount position.</li>
+<li><strong>Round 2 (2 weeks in, +50% heavier):</strong> Three submissions. Hit a clean <strong>Ko-Soto Gari</strong> while he was signle legged, sending him flat on his back. <em>Takeaway:</em> Avoid standing takedowns on brand-new partners</li>
+<li><strong>Round 3 (Veteran partner, heavier, ~10 yrs experience):</strong> Got submitted multiple times. <em>Takeaway:</em> Avoid putting strength in positions that don't give me a submission. Great learning experience.</li>
+</ul>
+<p>Honestly, now that I look back, I think I should not have done this to a new persom. Especially since I myself got hurt from a takedown 2 months ago. Will keep this in mind.</p>
+
+		</div>
+	</article><article id="session-10" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-10">Session #10</a>
+				<time datetime="2026-10-23">23 October 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="positional-sparring-mount-side-mount-and-guard">Positional Sparring (Mount, Side Mount &amp; Guard)</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">mount</li>
+				<li class="bjj-tag">side-mount</li>
+				<li class="bjj-tag">guard</li>
+				<li class="bjj-tag">injury</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Positional sparring with mount, side-mount and guard. After the session I was feeling some sprain again in my left elbow.</p>
+
+		</div>
+	</article><article id="session-9" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-9">Session #9</a>
+				<time datetime="2026-10-19">19 October 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="kimura-defenses-from-mount-and-first-ankle-locks">Kimura Defenses from Mount &amp; First Ankle Locks</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">mount</li>
+				<li class="bjj-tag">kimura</li>
+				<li class="bjj-tag">ankle-lock</li>
+				<li class="bjj-tag">live-rolling</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<h3 id="drilled">Drilled</h3>
+<p>Yesterday (2026-10-19) was yet another BJJ class. We learnt some variations from Kimora when the opponent tries to defend. Two positions, first where app tries to take his hand behind his head, and second when he tries to take his take over his face. And we are in mount position.</p>
+<h3 id="live-rolling-2">Live Rolling</h3>
+<p>After the drills, it was time for the live rounds (rolling). My left elbow still hasn’t totally recovered, but I gave rolling a chance. I tell my partners that I have issue with my left elbow, and they were respectful with it.</p>
+<p>I rolled with three guys.</p>
+<ul>
+<li><strong>Partner X (wrestling background, 3 months BJJ vs my 1 month):</strong> We both rolled and couldn’t submit each other in given 2 minutes. But it was a good scramble.</li>
+<li><strong>Partner Y (stronger and more muscular):</strong> In first round, after a little bit of scrabble, I took his leg. And performed an ankle lock. He tapped out. In second round, I was tired and gave him guard position. But he couldn’t use it. I put my bald head in his chest to somewhat nullify his guard. Time was up.</li>
+<li><strong>Partner Z (probably newer than me):</strong> I submitted him three times in 2 minutes, and the third being an ankle lock.</li>
+</ul>
+<h3 id="reflection">Reflection</h3>
+<p>So I performed my life’s first ankle locks yesterday. My left elbow still hasn’t recovered completely, but it’s a lot better. Feeling some cramp in my left hip flexor, probably due to all that scrambling. Because I was not feeling it after the Monday morning’s run.</p>
+<p>Overall happy with yesterday’s outcome. I know I should not let submitting my opps go to my head, because this is not a competition, and they weren’t doing their 100%.</p>
+
+		</div>
+	</article><article id="session-8" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-8">Session #8</a>
+				<time datetime="2026-10-16">16 October 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="americana-and-kimura-no-rolling">Americana &amp; Kimura (No Rolling)</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">americana</li>
+				<li class="bjj-tag">kimura</li>
+				<li class="bjj-tag">injury</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Americana, Kimora. Did not roll. Elbow injury hasn't recovered entirely.</p>
+
+		</div>
+	</article><article id="session-7" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-7">Session #7</a>
+				<time datetime="2026-10-12">12 October 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="triangle-drills-and-elbow-injury">Triangle Drills &amp; Elbow Injury</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">triangle</li>
+				<li class="bjj-tag">back-control</li>
+				<li class="bjj-tag">injury</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Triangle drills, and posting elbow injury. It happened after Gaurav took my back and wanted to take me down and I posted my arm.</p>
+
+		</div>
+	</article><article id="session-6" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-6">Session #6</a>
+				<time datetime="2026-09-25">25 September 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="americana-from-side-mount">Americana from Side Mount</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">side-mount</li>
+				<li class="bjj-tag">americana</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Americana from side-mount.</p>
+
+		</div>
+	</article><article id="session-5" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-5">Session #5</a>
+				<time datetime="2026-09-18">18 September 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="kesa-gatame-and-reverse-kesa">Kesa-Gatame &amp; Reverse Kesa</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">kesa-gatame</li>
+				<li class="bjj-tag">reverse-kesa</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Kesa, Reverse-Kesa.</p>
+
+		</div>
+	</article><article id="session-4" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-4">Session #4</a>
+				<time datetime="2026-09-07">7 September 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="x-guard-sweep-to-ankle-lock">X-Guard Sweep to Ankle Lock</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">x-guard</li>
+				<li class="bjj-tag">sweep</li>
+				<li class="bjj-tag">ankle-lock</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>X-guard sweep. Sweep to ankle lock.</p>
+
+		</div>
+	</article><article id="session-3" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-3">Session #3</a>
+				<time datetime="2026-09-04">4 September 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="first-submissions">First Submissions</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">live-rolling</li>
+				<li class="bjj-tag">submission</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Learnt from CP (ChandrPrakash) Pandey. Got my first submission. Submitted two 20 year olds.</p>
+
+		</div>
+	</article><article id="session-2" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-2">Session #2</a>
+				<time datetime="2026-08-31">31 August 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="gift-wrap-and-armbar-from-mount">Gift-Wrap &amp; Armbar from Mount</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">mount</li>
+				<li class="bjj-tag">gift-wrap</li>
+				<li class="bjj-tag">armbar</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>First proper class. Gift-wrap, and arm-bar from mount.</p>
+
+		</div>
+	</article><article id="session-1" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-1">Session #1</a>
+				<time datetime="2026-08-24">24 August 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="trial-class-and-breakfalls">Trial Class &amp; Breakfalls</h2>
+			<ul class="bjj-tags" aria-label="Positions and topics">
+				<li class="bjj-tag">breakfall</li>
+				<li class="bjj-tag">trial</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Trial class, breakfall hurt my neck.</p>
+
+		</div>
+	</article>
+</div>
+
+
+			</heading-anchors>
+		</main>
+
+		<footer>
+			<p>
+				<!-- <em>Built with <a href="https://www.11ty.dev/">Eleventy v3.1.2</a></em> -->
+			</p>
+		</footer>
+
+		<!-- This page `/bjj/` was built on 2026-12-10T06:49:03.015Z -->
+		<script type="module" src="/dist/xbxy_EL6cU.js"></script>
+	</body>
+</html>
