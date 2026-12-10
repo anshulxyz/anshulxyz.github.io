@@ -55,7 +55,13 @@ export default function(eleventyConfig) {
 	});
 
 	eleventyConfig.addFilter("filterTagList", function filterTagList(tags) {
-		return (tags || []).filter(tag => ["all", "posts"].indexOf(tag) === -1);
+		return (tags || []).filter(tag => ["all", "posts", "bjjLog"].indexOf(tag) === -1);
+	});
+
+	eleventyConfig.addFilter("filterRoutableTags", function filterRoutableTags(tags, collections) {
+		return (tags || []).filter(tag =>
+			(collections?.[tag] || []).some(item => Boolean(item.url))
+		);
 	});
 
 	eleventyConfig.addFilter("sortAlphabetically", strings =>

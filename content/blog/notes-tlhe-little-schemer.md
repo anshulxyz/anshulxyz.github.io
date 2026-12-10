@@ -3,7 +3,13 @@ title: "Note: The Little Schemer"
 description: Major learnings I got from the book The Little Schemer
 date: 2026-03-03
 tags: scheme, fp
+draft: true
 ---
+
+- Write the "hello world"
+ - How to write to STDOUT
+- TODO show bodmas eval
+- write a basic function
 
 ## Intro
 

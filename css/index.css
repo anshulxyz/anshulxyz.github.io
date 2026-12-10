@@ -1,5 +1,35 @@
-body { font-size: 1.1rem; padding: 0 1rem; }
+body {
+	padding: 0 1rem;
+	font-family: "Inter", sans-serif;
+	background-color: Beige;
+}
+
 main { max-width: 70ch; }
+
+.visually-hidden {
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px;
+}
+
+#skip-link:focus {
+	clip: auto;
+	clip-path: none;
+	height: auto;
+	overflow: visible;
+	position: fixed;
+	inset-block-start: 0.75rem;
+	inset-inline-start: 0.75rem;
+	width: auto;
+	padding: 0.35rem 0.65rem;
+	background: Beige;
+	border: 1px solid currentColor;
+	z-index: 100;
+}
 
 pre code.hljs {
   display: block;
