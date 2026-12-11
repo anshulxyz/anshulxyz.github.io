@@ -37,7 +37,7 @@
 	"dependencies": {
 		"@zachleat/heading-anchors": "^1.1.0",
 		"katex": "^0.19.1",
-		"markdown-it": "^14.1.1",
+		"markdown-it": "^15.0.3",
 		"markdown-it-highlightjs": "^4.3.0"
 	}
 }
