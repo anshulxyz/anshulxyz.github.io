@@ -22,11 +22,11 @@
 	},
 	"license": "MIT",
 	"engines": {
-		"node": ">=20"
+		"node": ">=22"
 	},
 	"devDependencies": {
 		"@11ty/eleventy": "^3.1.8",
-		"@11ty/eleventy-img": "^6.0.4",
+		"@11ty/eleventy-img": "^7.1.1",
 		"@11ty/eleventy-navigation": "^1.0.5",
 		"@11ty/eleventy-plugin-rss": "^3.1.0",
 		"cross-env": "^10.1.0",
