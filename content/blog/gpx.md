@@ -37,4 +37,8 @@ $$
 
 Next obvious step from here would be to find distance of two points on the surface of a sphere.
 
-But before I do that, I need to learn Trigonometry.
+But before I learn to do that, I need to learn some Trigonometry.
+
+## Trigonometry
+
+
