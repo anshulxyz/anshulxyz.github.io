@@ -20,6 +20,7 @@ Welcome to my personal corner of the web.
 
 {% set publishedLists = collections.publishedLists %}
 {% set publishedPosts = collections.publishedPosts %}
+{% set bjjSessions = collections.bjjLog or [] %}
 {% set postsCount = publishedPosts | length %}
 {% set latestPostsCount = postsCount | min(numberOfLatestPostsToShow) %}
 {% set postslist = publishedPosts | head(-1 * numberOfLatestPostsToShow) %}
@@ -30,11 +31,15 @@ Welcome to my personal corner of the web.
 		<a href="{{ item.url }}">{% if item.data.title %}{{ item.data.title }}{% else %}<code>{{ item.url }}</code>{% endif %}</a>
 	</li>
 {%- endfor %}
+{%- if bjjSessions.length %}
+	{%- set latestBjj = bjjSessions | last %}
+	<li>
+		<a href="/bjj/">BJJ Training Log</a> (last updated on <time datetime="{{ latestBjj.date | htmlDateString }}">{{ latestBjj.date | readableDate }}</time>)
+	</li>
+{%- endif %}
 {%- for post in postslist | reverse %}
 	<li>
-		<a href="{{ post.url }}">{% if post.data.title %}{{ post.data.title }}{% else %}<code>{{ post.url }}</code>{% endif %}</a>
-		<span>&nbsp;</span>
-		<time datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate("LLLL yyyy") }}</time>
+		<a href="{{ post.url }}">{% if post.data.title %}{{ post.data.title }}{% else %}<code>{{ post.url }}</code>{% endif %}</a> (<time datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate }}</time>)
 	</li>
 {%- endfor %}
 </ul>

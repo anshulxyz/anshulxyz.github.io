@@ -59,14 +59,16 @@ export default async function(eleventyConfig) {
 		bundleHtmlContentFromSelector: "script",
 	});
 
+	const isDraftVisible = (data) => !data.unlisted && (!data.draft || process.env.ELEVENTY_RUN_MODE !== "build");
+
 	eleventyConfig.addCollection("publishedPosts", (collection) => {
-		return collection.getFilteredByTag("posts").filter(post => !post.data.unlisted && !post.data.draft);
+		return collection.getFilteredByTag("posts").filter(post => isDraftVisible(post.data));
 	});
 
 	eleventyConfig.addCollection("publishedLists", (collection) => {
 		return collection
 			.getFilteredByTag("lists")
-			.filter(item => !item.data.unlisted && !item.data.draft)
+			.filter(item => isDraftVisible(item.data))
 			.sort((a, b) => (a.data.title || "").localeCompare(b.data.title || ""));
 	});
 
