@@ -1,11 +1,11 @@
 export default {
-	title: "Anshul Chauhan",
+	title: "Anshul's",
 	url: "https://anshulchauhan.com/",
 	language: "en",
-	description: "I am writing about my experiences as a software craftsman and a human.",
+	description: "I am writing about the things that interest me.",
 	author: {
 		name: "Anshul Chauhan",
-		email: "youremailaddress@example.com",
+		email: "example@example.com",
 		url: "https://anshulchauhan.com/about/"
 	}
 }
