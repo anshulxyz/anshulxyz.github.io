@@ -78,3 +78,5 @@ Yes, in the second half of 2027, for the following reasons:
 2. I want to improve my running form.
 3. I like participating in these events with my father-in-law.
 4. I like doing things I don't particularly enjoy.
+
+<img src="/img/2026-bajaj-pune-marathon-001.avif" alt="Anshul running the Bajaj Pune Marathon 2026 wearing blue race shirt and bib 23648, giving two thumbs up" width="1639" height="1639" loading="lazy" decoding="async" eleventy:ignore>
