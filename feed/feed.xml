@@ -6,11 +6,73 @@
   <subtitle>This is a longer description about your blog.</subtitle>
   <link href="https://example.com/feed/feed.xml" rel="self" />
   <link href="https://example.com/" />
-  <updated>2023-03-04T00:00:00Z</updated>
+  <updated>2026-12-15T00:00:00Z</updated>
   <id>https://example.com/</id>
   <author>
     <name>Your Name</name>
   </author>
+  <entry>
+    <title>First Half-Marathon</title>
+    <link href="https://example.com/blog/bajaj-2026/" />
+    <updated>2026-12-15T00:00:00Z</updated>
+    <id>https://example.com/blog/bajaj-2026/</id>
+    <content type="html">&lt;h2 id=&quot;experience&quot;&gt;Experience&lt;/h2&gt;
+&lt;p&gt;On 13 December 2026, I ran 21.1 km at the &lt;strong&gt;Bajaj Pune Marathon (2026)&lt;/strong&gt; in 2 hours 36 minutes 20 seconds.&lt;/p&gt;
+&lt;p&gt;This was the first time I had run a half-marathon.
+My previous max distance was 10 km.
+And I had only ever run 10 km twice before.
+You could say that I started this race unprepared.&lt;/p&gt;
+&lt;p&gt;I couldn&#39;t get any proper sleep the night before the race.
+I woke up at 2:30 AM.
+I drove to Khadki to reach the starting line at 3:45 AM.
+The race started at 4:30 AM.&lt;/p&gt;
+&lt;p&gt;At the starting line of the race, I high-fived Sha&#39;Carri Richardson.
+I was pretty stoked about that.&lt;/p&gt;
+&lt;p&gt;After the 6 km mark, I started feeling pain in my left ankle.
+And after the 7 km mark, my right ankle joined the pain party too.
+It was expected, because that was the pattern I had been noticing in my practice runs.&lt;/p&gt;
+&lt;p&gt;Once the pain became unbearable, which happened around the 9 km mark, I changed my strategy.
+Then, I introduced the run-walk ratio of 7:2.
+That is, run for 7 minutes, walk for 2, and repeat.&lt;/p&gt;
+&lt;p&gt;What was new, though, was the pain I started feeling in my knees after the 9 km mark, especially behind them.
+I felt really frustrated with myself in the moment.
+I was upset that I couldn&#39;t even run 10 km without pain.&lt;/p&gt;
+&lt;p&gt;Thankfully, the route was pretty much flat.
+Had there been any downhill running, I&#39;m sure the experience would have been 10 times worse.&lt;/p&gt;
+&lt;h2 id=&quot;why-was-i-running&quot;&gt;Why was I running?&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;I like sports in general.&lt;/li&gt;
+&lt;li&gt;To show that you can just do things.&lt;/li&gt;
+&lt;li&gt;To accompany my father-in-law. He&#39;s a runner, and he ran 21.1 km in 2 hours 3 minutes.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;rant-on-running&quot;&gt;Rant on running&lt;/h2&gt;
+&lt;p&gt;And now a little rant on the act of running itself.
+I have never felt a &amp;quot;runner&#39;s high&amp;quot;.
+Running is very different from my other sports: football and Brazilian Jiu-Jitsu (BJJ).
+Football and BJJ involve a back-and-forth with an opponent.
+You&#39;re constantly attacking and defending against a person or a group.
+Thus, football/BJJ have more in-game ups and downs.&lt;/p&gt;
+&lt;p&gt;Meanwhile, running doesn&#39;t give me the same kind of feedback.
+So when I compare running to these sports, running feels &lt;em&gt;unsophisticated&lt;/em&gt; to me.&lt;/p&gt;
+&lt;p&gt;Up until September of this year (2026), I had only ever used running as a warm-up.
+Something more fun followed the running.&lt;/p&gt;
+&lt;p&gt;Maybe a lot of how I feel about running applies to endurance sports in general.&lt;/p&gt;
+&lt;p&gt;Or Maybe I&#39;d enjoy running a lot more if I was any good at it?&lt;/p&gt;
+&lt;h2 id=&quot;whats-next&quot;&gt;What&#39;s next?&lt;/h2&gt;
+&lt;p&gt;There&#39;s also something called &amp;quot;trail running&amp;quot;, which I might enjoy a lot more because it is more technical.
+You&#39;re constantly facing different kinds of landing surfaces, different angles, etc.
+I might enjoy that more than running on the roads.
+But I know it demands even stronger legs and ankles than what I currently have.&lt;/p&gt;
+&lt;p&gt;Will I participate in another road running event?&lt;/p&gt;
+&lt;p&gt;Yes, in the second half of 2027, for the following reasons:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;I want to shave some minutes off my half-marathon record.&lt;/li&gt;
+&lt;li&gt;I want to improve my running form.&lt;/li&gt;
+&lt;li&gt;I like participating in these events with my father-in-law.&lt;/li&gt;
+&lt;li&gt;I like doing things I don&#39;t particularly enjoy.&lt;/li&gt;
+&lt;/ol&gt;
+</content>
+  </entry>
   <entry>
     <title>Program Review: Super Squats</title>
     <link href="https://example.com/blog/review-super-squats/" />

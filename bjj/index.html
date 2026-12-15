@@ -44,6 +44,24 @@ main { max-width: 70ch; }
 	z-index: 100;
 }
 
+.tag-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.tag-pill {
+	font-size: 0.8rem;
+	line-height: 1.3;
+	padding: 0.15rem 0.55rem;
+	border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+	border-radius: 999px;
+	background-color: color-mix(in srgb, currentColor 4%, transparent);
+}
+
 pre code.hljs {
   display: block;
   overflow-x: auto;
@@ -186,24 +204,6 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 	text-wrap: balance;
 }
 
-.bjj-tags {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.4rem;
-	list-style: none;
-	padding: 0;
-	margin: 0;
-}
-
-.bjj-tag {
-	font-size: 0.8rem;
-	line-height: 1.3;
-	padding: 0.15rem 0.55rem;
-	border: 1px solid color-mix(in srgb, currentColor 22%, transparent);
-	border-radius: 999px;
-	background-color: color-mix(in srgb, currentColor 4%, transparent);
-}
-
 .bjj-session-body {
 	text-wrap: pretty;
 }
@@ -254,10 +254,10 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 				<time datetime="2026-12-11">11 December 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="kimura-from-closed-guard">Kimura from Closed Guard</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">kimura</li>
-				<li class="bjj-tag">sweep</li>
-				<li class="bjj-tag">guillotine</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">kimura</li>
+				<li class="tag-pill">sweep</li>
+				<li class="tag-pill">guillotine</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -282,9 +282,9 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-12-05">5 December 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="first-open-mat-session">First Open Mat Session</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">openmat</li>
-				<li class="bjj-tag">injury</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">openmat</li>
+				<li class="tag-pill">injury</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -303,11 +303,11 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-12-04">4 December 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="back-control-submissions-and-escape">Back Control Submissions &amp; Escape</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">back-control</li>
-				<li class="bjj-tag">rnc</li>
-				<li class="bjj-tag">armbar</li>
-				<li class="bjj-tag">mount</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">back-control</li>
+				<li class="tag-pill">rnc</li>
+				<li class="tag-pill">armbar</li>
+				<li class="tag-pill">mount</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -327,13 +327,13 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-11-27">27 November 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="return-from-elbow-recovery-and-closed-guard-100-series">Return from Elbow Recovery &amp; Closed Guard 100% Series</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">closed-guard</li>
-				<li class="bjj-tag">guillotine</li>
-				<li class="bjj-tag">100-percent-sweep</li>
-				<li class="bjj-tag">rnc</li>
-				<li class="bjj-tag">mount</li>
-				<li class="bjj-tag">ko-soto-gari</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">closed-guard</li>
+				<li class="tag-pill">guillotine</li>
+				<li class="tag-pill">100-percent-sweep</li>
+				<li class="tag-pill">rnc</li>
+				<li class="tag-pill">mount</li>
+				<li class="tag-pill">ko-soto-gari</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -363,11 +363,11 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-10-23">23 October 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="positional-sparring-mount-side-mount-and-guard">Positional Sparring (Mount, Side Mount &amp; Guard)</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">mount</li>
-				<li class="bjj-tag">side-mount</li>
-				<li class="bjj-tag">guard</li>
-				<li class="bjj-tag">injury</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">mount</li>
+				<li class="tag-pill">side-mount</li>
+				<li class="tag-pill">guard</li>
+				<li class="tag-pill">injury</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -381,11 +381,11 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-10-19">19 October 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="kimura-defenses-from-mount-and-first-ankle-locks">Kimura Defenses from Mount &amp; First Ankle Locks</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">mount</li>
-				<li class="bjj-tag">kimura</li>
-				<li class="bjj-tag">ankle-lock</li>
-				<li class="bjj-tag">live-rolling</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">mount</li>
+				<li class="tag-pill">kimura</li>
+				<li class="tag-pill">ankle-lock</li>
+				<li class="tag-pill">live-rolling</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -411,10 +411,10 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-10-16">16 October 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="americana-and-kimura-no-rolling">Americana &amp; Kimura (No Rolling)</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">americana</li>
-				<li class="bjj-tag">kimura</li>
-				<li class="bjj-tag">injury</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">americana</li>
+				<li class="tag-pill">kimura</li>
+				<li class="tag-pill">injury</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -428,10 +428,10 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-10-12">12 October 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="triangle-drills-and-elbow-injury">Triangle Drills &amp; Elbow Injury</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">triangle</li>
-				<li class="bjj-tag">back-control</li>
-				<li class="bjj-tag">injury</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">triangle</li>
+				<li class="tag-pill">back-control</li>
+				<li class="tag-pill">injury</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -445,9 +445,9 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-09-25">25 September 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="americana-from-side-mount">Americana from Side Mount</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">side-mount</li>
-				<li class="bjj-tag">americana</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">side-mount</li>
+				<li class="tag-pill">americana</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -461,9 +461,9 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-09-18">18 September 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="kesa-gatame-and-reverse-kesa">Kesa-Gatame &amp; Reverse Kesa</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">kesa-gatame</li>
-				<li class="bjj-tag">reverse-kesa</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">kesa-gatame</li>
+				<li class="tag-pill">reverse-kesa</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -477,10 +477,10 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-09-07">7 September 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="x-guard-sweep-to-ankle-lock">X-Guard Sweep to Ankle Lock</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">x-guard</li>
-				<li class="bjj-tag">sweep</li>
-				<li class="bjj-tag">ankle-lock</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">x-guard</li>
+				<li class="tag-pill">sweep</li>
+				<li class="tag-pill">ankle-lock</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -494,9 +494,9 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-09-04">4 September 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="first-submissions">First Submissions</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">live-rolling</li>
-				<li class="bjj-tag">submission</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">live-rolling</li>
+				<li class="tag-pill">submission</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -510,10 +510,10 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-08-31">31 August 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="gift-wrap-and-armbar-from-mount">Gift-Wrap &amp; Armbar from Mount</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">mount</li>
-				<li class="bjj-tag">gift-wrap</li>
-				<li class="bjj-tag">armbar</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">mount</li>
+				<li class="tag-pill">gift-wrap</li>
+				<li class="tag-pill">armbar</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -527,9 +527,9 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 				<time datetime="2026-08-24">24 August 2026</time>
 			</div>
 			<h2 class="bjj-session-title" id="trial-class-and-breakfalls">Trial Class &amp; Breakfalls</h2>
-			<ul class="bjj-tags" aria-label="Positions and topics">
-				<li class="bjj-tag">breakfall</li>
-				<li class="bjj-tag">trial</li>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">breakfall</li>
+				<li class="tag-pill">trial</li>
 			</ul>
 		</header>
 		<div class="bjj-session-body">
@@ -549,7 +549,7 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 			</p>
 		</footer>
 
-		<!-- This page `/bjj/` was built on 2026-12-11T15:41:29.314Z -->
+		<!-- This page `/bjj/` was built on 2026-12-15T13:02:07.994Z -->
 		<script type="module" src="/dist/qUi4CpUNIF.js"></script>
 	</body>
 </html>
