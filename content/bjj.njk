@@ -32,16 +32,11 @@ description: Reverse-chronological Brazilian Jiu-Jitsu training notes.
 			{%- if entry.data.title %}
 			<h2 class="bjj-session-title">{{ entry.data.title }}</h2>
 			{%- endif %}
-			{%- set positionTags = [] %}
-			{%- for tag in entry.data.tags or [] %}
-				{%- if tag != "bjjLog" and tag != "all" and tag != "posts" %}
-					{%- set positionTags = (positionTags.push(tag), positionTags) %}
-				{%- endif %}
-			{%- endfor %}
+			{%- set positionTags = entry.data.tags | filterTagList %}
 			{%- if positionTags.length %}
-			<ul class="bjj-tags" aria-label="Positions and topics">
+			<ul class="tag-list" aria-label="Positions and topics">
 				{%- for tag in positionTags %}
-				<li class="bjj-tag">{{ tag }}</li>
+				<li class="tag-pill">{{ tag }}</li>
 				{%- endfor %}
 			</ul>
 			{%- endif %}

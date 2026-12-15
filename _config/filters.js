@@ -55,7 +55,8 @@ export default function(eleventyConfig) {
 	});
 
 	eleventyConfig.addFilter("filterTagList", function filterTagList(tags) {
-		return (tags || []).filter(tag => ["all", "posts", "bjjLog"].indexOf(tag) === -1);
+		const list = typeof tags === "string" ? [tags] : (tags || []);
+		return list.filter(tag => ["all", "posts", "bjjLog"].indexOf(tag) === -1);
 	});
 
 	eleventyConfig.addFilter("filterRoutableTags", function filterRoutableTags(tags, collections) {
