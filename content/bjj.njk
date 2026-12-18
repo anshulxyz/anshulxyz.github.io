@@ -12,21 +12,12 @@ description: Reverse-chronological Brazilian Jiu-Jitsu training notes.
 {% if sessions.length %}
 <div class="bjj-feed">
 {%- for entry in sessions | reverse %}
-	{%- set anchorId -%}
-		{%- if entry.data.session !== undefined and entry.data.session !== null and entry.data.session !== "" -%}
-			session-{{ entry.data.session }}
-		{%- else -%}
-			session-{{ entry.date | htmlDateString }}
-		{%- endif -%}
-	{%- endset -%}
+	{%- set sessionNumber = loop.revindex -%}
+	{%- set anchorId = "session-" ~ sessionNumber -%}
 	<article id="{{ anchorId }}" class="bjj-session">
 		<header class="bjj-session-header">
 			<div class="bjj-session-meta">
-				{%- if entry.data.session !== undefined and entry.data.session !== null and entry.data.session !== "" %}
-				<a class="bjj-session-number" href="#{{ anchorId }}">Session #{{ entry.data.session }}</a>
-				{%- else %}
-				<a class="bjj-session-number" href="#{{ anchorId }}">{{ entry.date | htmlDateString }}</a>
-				{%- endif %}
+				<a class="bjj-session-number" href="#{{ anchorId }}">Session #{{ sessionNumber }}</a>
 				<time datetime="{{ entry.date | htmlDateString }}">{{ entry.date | readableDate }}</time>
 			</div>
 			{%- if entry.data.title %}
