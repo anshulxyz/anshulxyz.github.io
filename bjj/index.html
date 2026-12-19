@@ -156,8 +156,17 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 .hljs-strong {
   font-weight: bold
 }
+body {
+	font-family: "EB Garamond", Georgia, serif;
+}
+
+main {
+	max-width: 80ch;
+}
+
 .bjj-intro {
 	color: color-mix(in srgb, currentColor 70%, transparent);
+	font-size: 1.125rem;
 	margin-block-end: 2rem;
 }
 
@@ -186,7 +195,7 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 	flex-wrap: wrap;
 	align-items: baseline;
 	gap: 0.35rem 0.75rem;
-	font-size: 0.9rem;
+	font-size: 0.95rem;
 	color: color-mix(in srgb, currentColor 65%, transparent);
 	margin-block-end: 0.35rem;
 }
@@ -204,19 +213,23 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 
 .bjj-session-title {
 	margin-block: 0 0.6rem;
-	font-size: 1.35rem;
+	font-size: 1.5rem;
 	line-height: 1.3;
 	text-wrap: balance;
 }
 
 .bjj-session-body {
-	text-wrap: pretty;
+	font-size: 1.125rem;
+	text-align: justify;
+	hyphens: auto;
 }
 
 .bjj-session-body h3 {
 	margin-block: 1.25rem 0.45rem;
-	font-size: 1.05rem;
+	font-size: 1.2rem;
 	line-height: 1.35;
+	text-align: start;
+	hyphens: manual;
 }
 
 .bjj-session-body p,
@@ -227,6 +240,9 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 		
 
 		<link rel="stylesheet" href="https://unpkg.com/katex@latest/dist/katex.min.css">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&display=swap">
 
 	</head>
 	<body>
@@ -252,7 +268,31 @@ Docco style used in http://jashkenas.github.com/docco/ converted by Simon Madine
 
 
 
-<div class="bjj-feed"><article id="session-14" class="bjj-session">
+<div class="bjj-feed"><article id="session-15" class="bjj-session">
+		<header class="bjj-session-header">
+			<div class="bjj-session-meta">
+				<a class="bjj-session-number" href="#session-15">Session #15</a>
+				<time datetime="2026-12-19">19 December 2026</time>
+			</div>
+			<h2 class="bjj-session-title" id="second-open-mat">Second Open Mat</h2>
+			<ul class="tag-list" aria-label="Positions and topics">
+				<li class="tag-pill">openmat</li>
+			</ul>
+		</header>
+		<div class="bjj-session-body">
+			<p>Second open mat session.
+There were only three folks (including me).
+The other two guys are heavier and more experienced than me.
+Submitted me multiple times in single rounds.
+We had many rounds.</p>
+<p>I was able to get in good postions, such as <em>Triangle</em> and <em>Guillotine</em>, but they always slipped out. I even got into <em>Mount</em>, but didn't have a clude what to do after that.</p>
+<p>I was too exhausted at the end of the session.
+Goes to show that my body is not conditioned to last the entire 1 hour (40 minutes? if we exclude warm-up) of Open Mat session.
+I was gasping for air. This is some thing that I need to work on in my gym sessions.</p>
+<p>Really grateful of my partners for teaching me.</p>
+
+		</div>
+	</article><article id="session-14" class="bjj-session">
 		<header class="bjj-session-header">
 			<div class="bjj-session-meta">
 				<a class="bjj-session-number" href="#session-14">Session #14</a>
@@ -554,7 +594,7 @@ resist going to the class today. Thankfully, I came out unscathed.</p>
 			</p>
 		</footer>
 
-		<!-- This page `/bjj/` was built on 2026-12-15T15:06:52.458Z -->
+		<!-- This page `/bjj/` was built on 2026-12-19T07:58:41.587Z -->
 		<script type="module" src="/dist/qUi4CpUNIF.js"></script>
 	</body>
 </html>
