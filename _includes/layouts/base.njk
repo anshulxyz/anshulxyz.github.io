@@ -40,6 +40,11 @@
 			rel="stylesheet"
 			href="https://unpkg.com/katex@latest/dist/katex.min.css"
 		/>
+		{%- if googleFont %}
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={{ googleFont }}&display=swap">
+		{%- endif %}
 
 	</head>
 	<body>
